@@ -1,11 +1,12 @@
 module github.com/kelein/micro-device-plugin
 
-go 1.26.0
+go 1.27.0
 
 require (
+	github.com/fsnotify/fsnotify v1.10.1
 	github.com/prometheus/client_golang v1.24.1
-	google.golang.org/grpc v1.84.0
-	k8s.io/kubelet v0.37.1
+	google.golang.org/grpc v1.85.0
+	k8s.io/kubelet v0.38.0
 )
 
 require (
@@ -15,13 +16,9 @@ require (
 	github.com/prometheus/client_model v0.6.2 // indirect
 	github.com/prometheus/common v0.70.1 // indirect
 	github.com/prometheus/procfs v0.21.1 // indirect
-)
-
-require (
-	github.com/fsnotify/fsnotify v1.10.1
-	golang.org/x/net v0.57.0 // indirect
-	golang.org/x/sys v0.47.0 // indirect
-	golang.org/x/text v0.40.0 // indirect
-	google.golang.org/genproto/googleapis/rpc v0.0.0-20260706201446-f0a921348800 // indirect
-	google.golang.org/protobuf v1.36.12-0.20260120151049-f2248ac996af // indirect
+	golang.org/x/net v0.63.0 // indirect
+	golang.org/x/sys v0.50.0 // indirect
+	golang.org/x/text v0.44.0 // indirect
+	google.golang.org/genproto/googleapis/rpc v0.0.0-20261202194610-22e8acf14972 // indirect
+	google.golang.org/protobuf v1.36.12 // indirect
 )
